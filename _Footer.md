@@ -1,0 +1,1 @@
+> ⚠️ **Disclaimer**: We are not responsible for any errors or data loss during participation.
